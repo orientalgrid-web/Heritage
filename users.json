@@ -1,0 +1,23 @@
+{
+  "orientalgrid@gmail.com": {
+    "password": "Stephney_2000",
+    "name": "Douglas idima",
+    "plan": "Free",
+    "credits": 25,
+    "workspaces": [
+      "Personal"
+    ],
+    "projects": [
+      {
+        "id": "1780000996857",
+        "name": "music",
+        "description": "streaming",
+        "react": "// No React code yet",
+        "api": "// No API route yet",
+        "sql": "-- No SQL schema yet",
+        "createdAt": 1780000996857,
+        "updatedAt": 1780000996857
+      }
+    ]
+  }
+}
